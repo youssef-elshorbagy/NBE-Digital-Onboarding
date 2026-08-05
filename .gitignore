@@ -1,0 +1,34 @@
+# =========================
+# Java & Maven
+# =========================
+target/
+*.class
+*.jar
+*.war
+
+# =========================
+# Python & OCR
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+venv/
+env/
+
+# =========================
+# IDEs & Editor Files
+# =========================
+.idea/
+*.iml
+.vscode/
+*.user
+nbproject/
+
+# =========================
+# Sensitive Credentials & DBs
+# =========================
+config.properties
+nbe_customers.db
+*.db
+*.sqlite
+.env
